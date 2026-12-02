@@ -29,9 +29,9 @@ Financial-Fraud-Detection/
 │   └── Financial_Fraud_Detection.ipynb
 └── screenshots/
     ├── overview.png
-    ├── fraud_detection.png
-    ├── model_performance.png
-    └── transaction_history.png
+    ├── fraud_detection.PNG
+    ├── model_performance.PNG
+    └── transaction_history.PNG
 ```
 
 ## Dataset
@@ -138,19 +138,19 @@ The project includes an interactive Streamlit application with four pages:
 
 **Overview Dashboard**
 
-![Overview Dashboard](screenshots/overview.png)
+![Overview Dashboard](screenshots/overview.PNG)
 
 **Fraud Detection**
 
-![Fraud Detection](screenshots/fraud_detection.png)
+![Fraud Detection](screenshots/fraud_detection.PNG)
 
 **Model Performance**
 
-![Model Performance](screenshots/model_performance.png)
+![Model Performance](screenshots/model_performance.PNG)
 
 **Transaction History**
 
-![Transaction History](screenshots/transaction_history.png)
+![Transaction History](screenshots/transaction_history.PNG)
 
 ## Installation and Setup
 
